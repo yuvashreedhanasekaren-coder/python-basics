@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.db
+.vscode/
+.idea/
+Python Basics Quiz.pptx
+class example sums.docx
+oops-Inheritance(diagram).png

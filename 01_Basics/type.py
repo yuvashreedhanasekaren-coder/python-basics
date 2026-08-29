@@ -1,0 +1,10 @@
+lis=()
+print(type(lis))
+tup=[]
+print(type(tup))
+st=set()
+print(type(st))
+st={}
+print(type(st))
+floAt=(1.2,2.34)
+print(type(floAt))

@@ -1,0 +1,9 @@
+n=int(input("Enter n:"))
+f0=-1
+f1=1
+i=1
+while i<=n:
+    fib=f0+f1
+    print(fib,end=' ')
+    f0,f1=f1,fib
+    i=i+1 
