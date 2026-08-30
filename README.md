@@ -747,3 +747,6 @@ GitHub:
 ⭐ If you find this repository useful, feel free to explore the different folders and programs.
 
 ````
+## Learning Progress
+- Organized Python learning files into structured topic folders.
+
